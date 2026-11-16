@@ -3,6 +3,8 @@ from flask_cors import CORS
 from PyPDF2 import PdfReader
 import os
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 CORS(app)
 
